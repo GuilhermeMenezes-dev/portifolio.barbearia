@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0d0d0d;
+    color: #f2f2f2;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #1a1a1a;
+    border-bottom: 2px solid #c9a04d;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #c9a04d;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    color: #f2f2f2;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #c9a04d;
+}
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #b3b3b3;
+    margin-bottom: 30px;
+}
+
+.btn-whatsapp {
+    display: inline-block;
+    background-color: #c9a04d;
+    color: #0d0d0d;
+    padding: 15px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background-color 0.3s, transform 0.2s;
+    box-shadow: 0 4px 20px rgba(201, 160, 77, 0.3);
+}
+
+.btn-whatsapp:hover {
+    background-color: #e0b95c;
+    transform: translateY(-2px);
+}
+.servicos {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.servicos h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.servicos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.servico-card {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 0.2s, border-color 0.2s;
+}
+.servico-card:hover {
+    transform: translateY(-4px);
+    border-color: #c9a04d;
+}
+
+.servico-card.destaque {
+    border-color: #c9a04d;
+}
+
+.servico-nome {
+    font-size: 16px;
+}
+
+.servico-preco {
+    font-size: 18px;
+    font-weight: bold;
+    color: #c9a04d;
+}
+
+.badge {
+    background-color: #c9a04d;
+    color: #0d0d0d;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 4px;
+    margin-left: 6px;
+}
+.barbeiros {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.barbeiros h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.barbeiro-card {
+    display: inline-block;
+}
+
+.barbeiro-foto {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #c9a04d;
+    margin-bottom: 15px;
+}
+
+.barbeiro-card h3 {
+    font-size: 22px;
+}
+.contato {
+    padding: 80px 40px;
+    background-color: #1a1a1a;
+}
+
+.eyebrow {
+    color: #c9a04d;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.contato h2 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 50px;
+}
+
+.destaque-texto {
+    color: #c9a04d;
+}
+
+.info-bloco {
+    margin-bottom: 30px;
+}
+
+.info-bloco h3 {
+    font-size: 18px;
+    color: #c9a04d;
+    margin-bottom: 10px;
+}
+
+.info-bloco p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+.info-bloco strong {
+    color: #c9a04d;
+}
+h1, h2, h3 {
+    font-weight: 700;
+}
+
+.logo {
+    font-weight: 700;
+}
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    body {
+        padding-top: 130px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .servicos-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 60px;
+    height: 60px;
+    background-color: #25D366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    z-index: 200;
+    transition: transform 0.2s;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
